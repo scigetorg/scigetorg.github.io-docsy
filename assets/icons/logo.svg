@@ -5,15 +5,15 @@
     <style>
       .st0 {
         display: none;
-        fill: #f1f2f2;
+        fill: #a0aab2;
       }
 
       .st1 {
-        fill: #fff;
+        fill: #a0aab2;
       }
 
       .st2 {
-        fill: #808285;
+        fill: #41579b;
       }
     </style>
   </defs>
