@@ -55,10 +55,10 @@ jobs:
           HUGO_ENV: production
         run: |
           if [[ "${{ github.repository }}" == "scigetorg/scigetorg.github.io" ]]; then
-            echo "Building for production domain: https://www.sciget.org/"
+            echo "Building for production domain: https://sciget.org/"
             hugo \
               --minify \
-              --baseURL "https://www.sciget.org/"
+              --baseURL "https://sciget.org/"
           else
             # Temporary fix for css paths in forks
             sed -i "s|canonifyURLs=true|canonifyURLs=false|g" config.toml
