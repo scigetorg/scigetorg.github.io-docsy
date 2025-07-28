@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: What version of Neurodesk are you running?
+      description: What version of SCIGET are you running?
       placeholder: e.g. v20221216
   - type: dropdown
     id: component

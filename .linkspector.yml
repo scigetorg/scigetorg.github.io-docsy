@@ -11,4 +11,4 @@ aliveStatusCodes:
   - 204
 replacementPatterns:
   - pattern: "^/"
-    replacement: "https://neurodesk.org/"
+    replacement: "https://sciget.org/"

@@ -42,9 +42,6 @@ jobs:
         id: pages
         uses: actions/configure-pages@v2
 
-      # - name: Set baseURL
-      #   run: sed -i "s|https://www.neurodesk.org/|${{ steps.pages.outputs.base_url }}/|g" config.toml
-
       - name: Install dependencies
         run: | 
           npm install
@@ -63,7 +60,7 @@ jobs:
             # Temporary fix for css paths in forks
             sed -i "s|canonifyURLs=true|canonifyURLs=false|g" config.toml
             sed -i "s|/static/|/sciget.github.io/static/|g" content/en/_index.md
-            sed -i "s|/static/|/sciget.github.io/static/|g" content/en/docs/Getting\ Started/Local/neurodeskapp.md
+            sed -i "s|/static/|/sciget.github.io/static/|g" content/en/docs/Getting\ Started/Local/scigetapp.md
             sed -i "s|/static/|/sciget.github.io/static/|g" content/en/docs/Overview/acknowledgement.md
             sed -i "s|/static/|/sciget.github.io/static/|g" content/en/docs/Overview/metrics.md
             # Construct the base URL for forks
@@ -115,7 +112,7 @@ jobs:
       #     crawler-api-key: ${{ secrets.CRAWLER_API_KEY }}
       #     algolia-app-id: ${{ secrets.ALGOLIA_APP_ID }}
       #     algolia-api-key: ${{ secrets.ALGOLIA_API_KEY }}
-      #     site-url: 'https://www.neurodesk.org'
+      #     site-url: 'https://sciget.org'
 
   # check-links:
   #   runs-on: ubuntu-latest
