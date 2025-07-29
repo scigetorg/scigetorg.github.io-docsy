@@ -6,3 +6,5 @@ menu:
   main:
     weight: 9
 ---
+
+> More information soon ...
