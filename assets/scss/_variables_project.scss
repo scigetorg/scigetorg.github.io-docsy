@@ -1,10 +1,57 @@
 $primary: #41579b;
 $secondary: #e07a5f;
 $dark: #2b3a67;
-$light: #ffffff;
+$white: #ffffff;
+$light: #F8F9FA;
 $enable-gradients: false;
 $enable-rounded: true;
 $enable-shadows: false;
 $td-enable-google-fonts: true;
 $google_font_name: "Pontano Sans";
 $google_font_family: "Pontano Sans:300,300i,400,400i,700,700i";
+
+.btn-primary {
+  background-color: var($primary);
+  border-color: var($primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var($dark);
+  border-color: var($dark);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var($primary) 0%, var($dark) 100%);
+  padding-top: 120px;
+  padding-bottom: 80px;
+  margin-top: 76px; /* Account for fixed navbar */
+}
+
+.hero-title {
+  background: linear-gradient(45deg, var($dark), var($secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: $dark;
+}
+
+/* Demo Section */
+.demo-container {
+  max-width: 800px;
+}
+
+/* Card Hover Effects */
+.benefit-card,
+.community-card,
+.feature-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover,
+.community-card:hover,
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
