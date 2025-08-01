@@ -54,8 +54,8 @@ html {
 
 /* Dark Theme Variables */
 [data-bs-theme="dark"] {
-  --bg-primary: #41579b;
-  --bg-secondary: #2D3C6C;;
+  --bg-primary: #41579b5c;
+  --bg-secondary: #2d3c6c96;;
   --text-primary: #ffffff;
   --text-secondary: #e0e0e0;
   --text-muted: #a0a0a0;
@@ -93,21 +93,19 @@ html {
 }
 
 .btn.btn-primary {
-  background-color: $dark;
-  border-color: $primary;
+  background-color: $primary;
 }
 
 .btn.btn-primary:hover,
 .btn.btn-primary:focus,
 .btn.btn-primary:active {
   background-color: linear-gradient(45deg, $primary, $dark);
-  border-color: $dark;
+  border-color: $primary;
   transition: background-color 0.1s ease;
 }
 
 .btn.btn-secondary {
   background-color: $secondary;
-  border-color: $primary;
 }
 .btn.btn-secondary:hover,
 .btn.btn-secondary:focus,

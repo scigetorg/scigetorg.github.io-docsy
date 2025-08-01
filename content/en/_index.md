@@ -13,7 +13,7 @@ linktitle: sciget
                         Your platform for flexible, scalable, accessible research​
                     </p>
                     <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
-                        <a class="btn btn-dark btn-lg px-4 py-3" href="/docs/get-started">Start Analyzing</a>
+                        <a class="btn btn-primary btn-lg px-4 py-3" href="/docs/get-started">Start Analyzing</a>
                         <a class="btn btn-secondary btn-lg px-4 py-3" href="/docs/about">Learn More</a>
                     </div>
             </div>
