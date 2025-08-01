@@ -4,7 +4,7 @@ linktitle: sciget
 ---
 
 <div class="d-flex flex-column min-vh-100">
-<section class="row td-box -bg-primary justify-content-left d-flex align-items-center col-big-desktop">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop">
     <div class="container">
         <div class="row align-items-center justify-content-center">
             <div class="col-md-8 order-md-1 text-center">
@@ -22,11 +22,15 @@ linktitle: sciget
 </section>
 
 <!-- Demo Section -->
-<section class="row td-box justify-content-left d-flex align-items-center col-big-desktop">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
+    background-image: url('/static/images/background-bottom.svg');
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 100% auto;">
     <div class="container">
         <div class="row">
             <div class="col-12 text-center">
-                <h2 class="display-5 fw-bold text-primary mb-5">See Sciget in Action</h2>
+                <h2 class="display-5 fw-bold mb-5 hero-title">See Sciget in Action</h2>
                 <div class="position-relative mx-auto demo-container">
                     <img src="/static/images/sciget.svg?height=400&width=800" alt="Sciget App Demo" class="img-fluid rounded shadow-lg" />
                     <div class="position-absolute top-50 start-50 translate-middle">
@@ -38,16 +42,28 @@ linktitle: sciget
 </section>
 
 <!-- Benefits Section -->
-<section class="row td-box -bg-primary justify-content-left d-flex align-items-center col-big-desktop" style="
-    background-image: url('/static/favicons/background-bottom.svg');
-    background-repeat: no-repeat;
-    background-position: bottom center;
-    background-size: 100% auto;">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
+    position: relative;
+    ">
+    <div style="
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('/static/images/background-bottom.svg');
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        background-size: 100% auto;
+        transform: scaleY(-1);
+        z-index: 0;
+        "></div>
     <div class="container">
         <div class="row">
-            <div class="col-12 text-center mb-5">
-                <h2 class="display-5 fw-bold text-white">Why Choose Sciget?</h2>
-                <p class="lead text-muted">Take Sciget and tailor it to your field's needs</p>
+            <div class="col-12 text-center mb-5" style="z-index: 200; color: white">
+                <h2 class="display-5 fw-bold" >Why Choose Sciget?</h2>
+                <p class="lead theme-text-muted">Take Sciget and tailor it to your field's needs</p>
             </div>
         </div>
         <div class="row g-4">
@@ -57,7 +73,7 @@ linktitle: sciget
                         <div class="mb-3">
                         <i class="fa-solid fa-cubes h1"></i>
                         </div>
-                        <h4 class="card-title text-primary">Containerization</h4>
+                        <h4 class="card-title hero-title">Containerization</h4>
                         <p class="card-text text-muted">Package your tools and dependencies in portable containers for consistent execution across environments.</p>
                     </div>
                 </div>
@@ -68,7 +84,7 @@ linktitle: sciget
                         <div class="mb-3">
                             <i class="fa-regular fa-user h1"></i>
                         </div>
-                        <h4 class="card-title text-primary">Personalization</h4>
+                        <h4 class="card-title hero-title">Personalization</h4>
                         <p class="card-text text-muted">Customize Sciget to match your specific research needs and workflow preferences.</p>
                     </div>
                 </div>
@@ -79,7 +95,7 @@ linktitle: sciget
                         <div class="mb-3">
                             <i class="fa-solid fa-check-double h1"></i>
                         </div>
-                        <h4 class="card-title text-primary">Reproducibility</h4>
+                        <h4 class="card-title hero-title">Reproducibility</h4>
                         <p class="card-text text-muted">Ensure your research is reproducible with version control and standardized environments.</p>
                     </div>
                 </div>
@@ -88,3 +104,128 @@ linktitle: sciget
     </div>
 </section>
 
+<!-- Communities Section -->
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" id="communities">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5 fw-bold theme-heading hero-title">Sciget Communities</h2>
+                <p class="lead theme-text-muted">Specialized solutions for different research domains</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card community-card">
+                    <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="Neuroimaging Community" />
+                    <div class="card-body">
+                        <h5 class="card-title theme-heading">Neuroimaging</h5>
+                        <p class="card-text theme-text-muted">Advanced tools for brain imaging analysis, from preprocessing to statistical modeling.</p>
+                        <a href="#" class="text-decoration-none fw-medium community-link">Explore Neuroimaging →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card community-card">
+                    <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="General Science Community" />
+                    <div class="card-body">
+                        <h5 class="card-title theme-heading">General Science</h5>
+                        <p class="card-text theme-text-muted">Versatile applications for data analysis across multiple scientific disciplines.</p>
+                        <a href="#" class="text-decoration-none fw-medium community-link">Explore General Science →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card community-card">
+                    <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="Bioinformatics Community" />
+                    <div class="card-body">
+                        <h5 class="card-title theme-heading">Bioinformatics</h5>
+                        <p class="card-text theme-text-muted">Specialized tools for genomics, proteomics, and computational biology research.</p>
+                        <a href="#" class="text-decoration-none fw-medium community-link">Explore Bioinformatics →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Features Section -->
+<section class="row td-box theme-section-alt justify-content-left d-flex align-items-center col-big-desktop"  id="features">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5 fw-bold theme-heading hero-title">Key Features</h2>
+                <p class="lead theme-text-muted">Everything you need for modern scientific analysis</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card feature-card">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-laptop-code h1"></i>
+                        </div>
+                        <h5 class="card-title theme-heading">Add Your Own Tools</h5>
+                        <p class="card-text theme-text-muted">Integrate custom software and scripts seamlessly into the platform.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card feature-card">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-layer-group h1"></i>
+                        </div>
+                        <h5 class="card-title theme-heading">Run Tools Anywhere</h5>
+                        <p class="card-text theme-text-muted">Execute your analysis on local machines, clusters, or cloud infrastructure.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card feature-card">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-chart-diagram h1"></i>
+                        </div>
+                        <h5 class="card-title theme-heading">Create Shareable Workflows</h5>
+                        <p class="card-text theme-text-muted">Build and share reproducible analysis pipelines with your team.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card feature-card">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-robot h1"></i>
+                        </div>
+                        <h5 class="card-title theme-heading">Use Powerful AI Copilots</h5>
+                        <p class="card-text theme-text-muted">Leverage AI assistance for code generation and analysis optimization.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card feature-card">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-upload h1"></i>
+                        </div>
+                        <h5 class="card-title theme-heading">Publish Your Analysis</h5>
+                        <p class="card-text theme-text-muted">Generate publication-ready reports and interactive visualizations.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm theme-card feature-card">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-share-nodes h1"></i>
+                        </div>
+                        <h5 class="card-title theme-heading">Share with Community</h5>
+                        <p class="card-text theme-text-muted">Contribute your tools and workflows to the global research community.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</div>
