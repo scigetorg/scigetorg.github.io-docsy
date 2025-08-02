@@ -183,7 +183,7 @@ linktitle: sciget
                 <div class="card h-100 border-0 shadow-sm theme-card feature-card">
                     <div class="card-body text-center p-4">
                         <div class="mb-3">
-                            <i class="fa-solid fa-layer-group h1"></i>
+                            <i class="fa-solid fa-desktop h1"></i>
                         </div>
                         <h5 class="card-title theme-heading">Run Tools Anywhere</h5>
                         <p class="card-text theme-text-muted">Execute your analysis on local machines, clusters, or cloud infrastructure.</p>
