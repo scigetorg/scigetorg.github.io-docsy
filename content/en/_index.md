@@ -61,7 +61,7 @@ linktitle: sciget
         "></div>
     <div class="container">
         <div class="row">
-            <div class="col-12 text-center mb-5" style="z-index: 200; color: white">
+            <div class="col-12 text-center mb-5" style="z-index: 0; color: white">
                 <h2 class="display-5 fw-bold" >Why Choose Sciget?</h2>
                 <p class="lead theme-text-muted">Take Sciget and tailor it to your field's needs</p>
             </div>
