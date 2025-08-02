@@ -116,8 +116,11 @@ linktitle: sciget
         <div class="row g-4">
             <div class="col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm theme-card community-card">
-                    <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="Neuroimaging Community" />
+                    <!-- <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="Neuroimaging Community" /> -->
                     <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-brain h1"></i>
+                        </div>
                         <h5 class="card-title theme-heading">Neuroimaging</h5>
                         <p class="card-text theme-text-muted">Advanced tools for brain imaging analysis, from preprocessing to statistical modeling.</p>
                         <a href="#" class="text-decoration-none fw-medium community-link">Explore Neuroimaging →</a>
@@ -126,8 +129,11 @@ linktitle: sciget
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm theme-card community-card">
-                    <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="General Science Community" />
+                    <!-- <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="General Science Community" /> -->
                     <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-flask h1"></i>
+                        </div>
                         <h5 class="card-title theme-heading">General Science</h5>
                         <p class="card-text theme-text-muted">Versatile applications for data analysis across multiple scientific disciplines.</p>
                         <a href="#" class="text-decoration-none fw-medium community-link">Explore General Science →</a>
@@ -136,8 +142,11 @@ linktitle: sciget
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm theme-card community-card">
-                    <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="Bioinformatics Community" />
+                    <!-- <img src="/placeholder.svg?height=200&width=300" class="card-img-top theme-card-img" alt="Bioinformatics Community" /> -->
                     <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fa-solid fa-dna h1"></i>
+                        </div>
                         <h5 class="card-title theme-heading">Bioinformatics</h5>
                         <p class="card-text theme-text-muted">Specialized tools for genomics, proteomics, and computational biology research.</p>
                         <a href="#" class="text-decoration-none fw-medium community-link">Explore Bioinformatics →</a>
