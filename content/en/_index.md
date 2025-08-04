@@ -123,7 +123,7 @@ linktitle: sciget
                         </div>
                         <h5 class="card-title theme-heading">Neuroimaging</h5>
                         <p class="card-text theme-text-muted">Advanced tools for brain imaging analysis, from preprocessing to statistical modeling.</p>
-                        <a href="#" class="text-decoration-none fw-medium community-link">Explore Neuroimaging →</a>
+                        <a href="https://neurodesk.org" class="text-decoration-none fw-medium community-link">Explore Neuroimaging →</a>
                     </div>
                 </div>
             </div>
@@ -231,6 +231,110 @@ linktitle: sciget
                         </div>
                         <h5 class="card-title theme-heading">Share with Community</h5>
                         <p class="card-text theme-text-muted">Contribute your tools and workflows to the global research community.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Access Section -->
+<section class="py-5 theme-section" id="access">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="display-6 fw-bold theme-heading mb-4">How You Access the Platform</h2>
+                <div class="d-flex flex-column gap-4">
+                    <div class="d-flex align-items-start">
+                        <div class="bg-orange text-white rounded-circle d-flex align-items-center justify-content-center me-3 step-number">
+                            <span class="fw-bold">1</span>
+                        </div>
+                        <div>
+                            <h5 class="theme-heading mb-2">Choose Your Environment</h5>
+                            <p class="theme-text-muted mb-0">Select from remote servers or run locally on any operating system.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <div class="bg-orange text-white rounded-circle d-flex align-items-center justify-content-center me-3 step-number">
+                            <span class="fw-bold">2</span>
+                        </div>
+                        <div>
+                            <h5 class="theme-heading mb-2">Start Analyzing</h5>
+                            <p class="theme-text-muted mb-0">Launch your workspace and begin your research immediately.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 mt-4 mt-lg-0">
+                <img src="/static/docs/about/platform.webp" alt="Platform Access" class="img-fluid theme-section-img" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Submit Section -->
+<section class="py-5 theme-section" id="submit">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-2">
+                <h2 class="display-6 fw-bold theme-heading mb-4">How You Submit Software</h2>
+                <div class="d-flex flex-column gap-4">
+                    <div class="d-flex align-items-start">
+                        <div class="bg-orange text-white rounded-circle d-flex align-items-center justify-content-center me-3 step-number">
+                            <span class="fw-bold">1</span>
+                        </div>
+                        <div>
+                            <h5 class="theme-heading mb-2">Package Your Tool</h5>
+                            <p class="theme-text-muted mb-0">Containerize your software with all dependencies included.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <div class="bg-orange text-white rounded-circle d-flex align-items-center justify-content-center me-3 step-number">
+                            <span class="fw-bold">2</span>
+                        </div>
+                        <div>
+                            <h5 class="theme-heading mb-2">Add Documentation</h5>
+                            <p class="theme-text-muted mb-0">Provide clear usage instructions and example datasets.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <div class="bg-orange text-white rounded-circle d-flex align-items-center justify-content-center me-3 step-number">
+                            <span class="fw-bold">3</span>
+                        </div>
+                        <div>
+                            <h5 class="theme-heading mb-2">Review</h5>
+                            <p class="theme-text-muted mb-0">Your submission undergoes peer review before publication.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 order-lg-1 mt-4 mt-lg-0">
+                <img src="/static/docs/about/package-tool.png" alt="Software Submission" class="img-fluid rounded theme-section-img" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Acknowledgements Section -->
+<section class="py-5 theme-section-alt">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="display-6 fw-bold theme-heading mb-4">Acknowledgements</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <p class="lead theme-text-muted mb-5">
+                            Sciget is made possible through the collaborative efforts of researchers, developers, 
+                            and institutions worldwide. We acknowledge the contributions of the open-source community, 
+                            funding agencies, and academic partners who make this platform a reality.
+                        </p>
+                        <div class="d-flex justify-content-center align-items-center flex-wrap gap-4">
+                            <img src="/static/docs/about/ARDC_logo.png" alt="ARDC" class="partner-logo theme-partner-logo" />
+                            <img src="/static/docs/about/czi_logo.png" alt="CZI" class="partner-logo theme-partner-logo" />
+                            <img src="/static/docs/about/nif.png" alt="NIF" class="partner-logo theme-partner-logo" />
+                            <img src="/static/docs/about/uq_logo.png" alt="UQ" class="partner-logo theme-partner-logo" />
+                            <img src="/static/docs/about/Wellcome_Trust_logo.png" alt="Wellcome" class="partner-logo theme-partner-logo" />
+                        </div>
                     </div>
                 </div>
             </div>

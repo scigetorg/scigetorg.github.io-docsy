@@ -92,6 +92,11 @@ html {
   background-color: var(--bg-secondary);
 }
 
+.theme-section-img {
+  opacity: var(--demo-img-opacity);
+  transition: opacity 0.3s ease;
+}
+
 .btn.btn-primary {
   background-color: $primary;
 }
@@ -154,4 +159,18 @@ html {
 .feature-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.theme-partner-logo {
+  opacity: var(--partner-logo-opacity);
+  transition: opacity 0.3s ease;
+}
+
+.theme-partner-logo:hover {
+  opacity: 1;
+}
+
+.partner-logo {
+  max-height: 60px;
+  max-width: 120px;
 }
