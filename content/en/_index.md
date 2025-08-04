@@ -4,14 +4,17 @@ linktitle: sciget
 ---
 
 <div class="d-flex flex-column min-vh-100">
-<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
+    background-image: url('/static/images/background-bottom.svg');
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 100% 110%;">
     <div class="container">
         <div class="row align-items-center justify-content-center">
             <div class="col-md-8 order-md-1 text-center">
-                    <img src="/static/images/sciget.svg" alt="Sciget App Demo" class="img-fluid rounded" style="max-width: 600px; max-height: 300px;" />
-                    <p></p><p></p>
-                    <h1 class="display-2 fw-bold mb-4 hero-title">Enabling Scientific Analysis</h1>
-                    <p class="lead mb-5 fs-4">
+                    <img src="/static/images/sciget.svg" alt="Sciget App Demo" class="img-fluid rounded mb-5" style="max-width: 600px; max-height: 300px;" />
+                    <h1 class="display-2 fw-bold mb-4 text-white mt-5">Enabling Scientific Analysis</h1>
+                    <p class="lead mb-5 fs-4 text-white">
                         Your platform for flexible, scalable, accessible research​
                     </p>
                     <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
@@ -241,7 +244,7 @@ linktitle: sciget
 </section>
 
 <!-- Access Section -->
-<section class="py-5 theme-section" id="access">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" id="access">
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-6">
@@ -268,14 +271,14 @@ linktitle: sciget
                 </div>
             </div>
             <div class="col-lg-6 mt-4 mt-lg-0">
-                <img src="/static/docs/about/platform.webp" alt="Platform Access" class="img-fluid theme-section-img" />
+                <img src="/static/docs/about/platforms.svg" alt="Platform Access" class="img-fluid theme-section-img" />
             </div>
         </div>
     </div>
 </section>
 
 <!-- Submit Section -->
-<section class="py-5 theme-section" id="submit">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" id="submit">
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-6 order-lg-2">
@@ -318,7 +321,7 @@ linktitle: sciget
 </section>
 
 <!-- Acknowledgements Section -->
-<section class="py-5 theme-section-alt -bg-primary ">
+<section class="row td-box theme-section-alt justify-content-left d-flex align-items-center col-big-desktop">
     <div class="container">
         <div class="row">
             <div class="col-12 text-center">
