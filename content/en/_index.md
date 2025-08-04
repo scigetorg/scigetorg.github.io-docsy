@@ -8,6 +8,8 @@ linktitle: sciget
     <div class="container">
         <div class="row align-items-center justify-content-center">
             <div class="col-md-8 order-md-1 text-center">
+                    <img src="/static/images/sciget.svg" alt="Sciget App Demo" class="img-fluid rounded" style="max-width: 600px; max-height: 300px;" />
+                    <p></p><p></p>
                     <h1 class="display-2 fw-bold mb-4 hero-title">Enabling Scientific Analysis</h1>
                     <p class="lead mb-5 fs-4">
                         Your platform for flexible, scalable, accessible research​
@@ -22,7 +24,7 @@ linktitle: sciget
 </section>
 
 <!-- Demo Section -->
-<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
+<!-- <section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
     background-image: url('/static/images/background-bottom.svg');
     background-repeat: no-repeat;
     background-position: bottom center;
@@ -39,7 +41,7 @@ linktitle: sciget
             </div>
         </div>
     </div>
-</section>
+</section> -->
 
 <!-- Benefits Section -->
 <section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
@@ -316,7 +318,7 @@ linktitle: sciget
 </section>
 
 <!-- Acknowledgements Section -->
-<section class="py-5 theme-section-alt">
+<section class="py-5 theme-section-alt -bg-primary ">
     <div class="container">
         <div class="row">
             <div class="col-12 text-center">
@@ -331,7 +333,7 @@ linktitle: sciget
                         <div class="d-flex justify-content-center align-items-center flex-wrap gap-4">
                             <img src="/static/docs/about/ARDC_logo.png" alt="ARDC" class="partner-logo theme-partner-logo" />
                             <img src="/static/docs/about/czi_logo.png" alt="CZI" class="partner-logo theme-partner-logo" />
-                            <img src="/static/docs/about/nif.png" alt="NIF" class="partner-logo theme-partner-logo" />
+                            <img src="/static/docs/about/nif-logo.svg" alt="NIF" class="partner-logo theme-partner-logo" />
                             <img src="/static/docs/about/uq_logo.png" alt="UQ" class="partner-logo theme-partner-logo" />
                             <img src="/static/docs/about/Wellcome_Trust_logo.png" alt="Wellcome" class="partner-logo theme-partner-logo" />
                         </div>
