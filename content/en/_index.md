@@ -4,17 +4,13 @@ linktitle: sciget
 ---
 
 <div class="d-flex flex-column min-vh-100">
-<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
-    background-image: url('/static/images/background-bottom.svg');
-    background-repeat: no-repeat;
-    background-position: bottom center;
-    background-size: 100% 110%;">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop">
     <div class="container">
         <div class="row align-items-center justify-content-center">
             <div class="col-md-8 order-md-1 text-center">
-                    <img src="/static/images/sciget.svg" alt="Sciget App Demo" class="img-fluid rounded mb-5" style="max-width: 600px; max-height: 300px;" />
-                    <h1 class="display-2 fw-bold mb-4 text-white mt-5">Enabling Scientific Analysis</h1>
-                    <p class="lead mb-5 fs-4 text-white">
+                    <img src="/static/images/sciget.svg" alt="Sciget App Demo" class="img-fluid rounded mt-4" style="max-width: 600px; max-height: 300px;" />
+                    <h1 class="display-2 fw-bold mb-4 hero-title mt-5">Enabling Scientific Analysis</h1>
+                    <p class="lead mb-5 fs-4">
                         Your platform for flexible, scalable, accessible research​
                     </p>
                     <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
@@ -47,27 +43,24 @@ linktitle: sciget
 </section> -->
 
 <!-- Benefits Section -->
-<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" style="
-    position: relative;
-    ">
+<section class="row td-box theme-section-alt justify-content-left d-flex align-items-center col-big-desktop" style="position: relative;"
+    >
     <div style="
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background-image: url('/static/images/background-bottom.svg');
-        background-repeat: no-repeat;
-        background-position: bottom center;
-        background-size: 100% auto;
-        transform: scaleY(-1);
-        z-index: 0;
-        "></div>
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/static/images/background-bottom.svg');
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+    "></div>
     <div class="container">
         <div class="row">
-            <div class="col-12 text-center mb-5" style="z-index: 0; color: white">
-                <h2 class="display-5 fw-bold" >Why Choose Sciget?</h2>
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5 fw-bold theme-heading hero-title" >Why Choose Sciget?</h2>
                 <p class="lead theme-text-muted">Take Sciget and tailor it to your field's needs</p>
             </div>
         </div>
@@ -110,11 +103,25 @@ linktitle: sciget
 </section>
 
 <!-- Communities Section -->
-<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" id="communities">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" id="communities" style="position: relative;">
+    <div style="
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('/static/images/background-bottom.svg');
+        background-repeat: no-repeat;
+        background-position: top center;
+        background-size: 100% auto;
+        transform: scaleY(-1);
+        margin-top: -50px;
+        "></div>
     <div class="container">
         <div class="row">
-            <div class="col-12 text-center mb-5">
-                <h2 class="display-5 fw-bold theme-heading hero-title">Sciget Communities</h2>
+            <div class="col-12 text-center mb-5" style="z-index: 0; color: white">
+                <h2 class="display-5 fw-bold theme-heading">Sciget Communities</h2>
                 <p class="lead theme-text-muted">Specialized solutions for different research domains</p>
             </div>
         </div>
@@ -278,7 +285,7 @@ linktitle: sciget
 </section>
 
 <!-- Submit Section -->
-<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop" id="submit">
+<section class="row td-box theme-section-alt justify-content-left d-flex align-items-center col-big-desktop" id="submit">
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-6 order-lg-2">
@@ -321,24 +328,24 @@ linktitle: sciget
 </section>
 
 <!-- Acknowledgements Section -->
-<section class="row td-box theme-section-alt justify-content-left d-flex align-items-center col-big-desktop">
+<section class="row td-box theme-section justify-content-left d-flex align-items-center col-big-desktop">
     <div class="container">
         <div class="row">
             <div class="col-12 text-center">
                 <h2 class="display-6 fw-bold theme-heading mb-4">Acknowledgements</h2>
                 <div class="row justify-content-center">
-                    <div class="col-lg-8">
+                    <div class="col-lg-12">
                         <p class="lead theme-text-muted mb-5">
                             Sciget is made possible through the collaborative efforts of researchers, developers, 
                             and institutions worldwide. We acknowledge the contributions of the open-source community, 
                             funding agencies, and academic partners who make this platform a reality.
                         </p>
                         <div class="d-flex justify-content-center align-items-center flex-wrap gap-4">
-                            <img src="/static/docs/about/ARDC_logo.png" alt="ARDC" class="partner-logo theme-partner-logo" />
-                            <img src="/static/docs/about/czi_logo.png" alt="CZI" class="partner-logo theme-partner-logo" />
-                            <img src="/static/docs/about/nif-logo.svg" alt="NIF" class="partner-logo theme-partner-logo" />
-                            <img src="/static/docs/about/uq_logo.png" alt="UQ" class="partner-logo theme-partner-logo" />
-                            <img src="/static/docs/about/Wellcome_Trust_logo.png" alt="Wellcome" class="partner-logo theme-partner-logo" />
+                                <div class="theme-partner-box"><img src="/static/docs/about/ARDC_logo.png" alt="ARDC" class="partner-logo theme-partner-logo" /></div>
+                                <div class="theme-partner-box"><img src="/static/docs/about/czi_logo.png" alt="CZI" class="partner-logo theme-partner-logo" /></div>
+                                <div class="theme-partner-box"><img src="/static/docs/about/nif-logo.svg" alt="NIF" class="partner-logo theme-partner-logo" /></div>
+                                <div class="theme-partner-box"><img src="/static/docs/about/uq_logo.png" alt="UQ" class="partner-logo theme-partner-logo" /></div>
+                                <div class="theme-partner-box"><img src="/static/docs/about/Wellcome_Trust_logo.png" alt="Wellcome" class="partner-logo theme-partner-logo" /></div>
                         </div>
                     </div>
                 </div>

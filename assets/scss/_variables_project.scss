@@ -35,8 +35,8 @@ html {
 
 /* Light Theme Variables */
 [data-bs-theme="light"] {
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8f9fa;
+  --bg-primary: linear-gradient(1deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 44%, rgba(220, 226, 232, 1) 74%, rgba(160, 170, 178, 1) 100%);
+  --bg-secondary: linear-gradient(-1deg,rgba(160, 170, 178, 1) 0%, rgba(220, 226, 232, 1) 40%, rgba(255, 255, 255, 1) 100%);
   --text-primary: #1a1a1a;
   --text-secondary: #666666;
   --text-muted: #6c757d;
@@ -54,8 +54,8 @@ html {
 
 /* Dark Theme Variables */
 [data-bs-theme="dark"] {
-  --bg-primary: #41579b5c;
-  --bg-secondary: #2d3c6c96;;
+  --bg-primary: linear-gradient(0deg,rgba(33, 44, 78, 1) 0%, rgba(74, 91, 148, 1) 65%, rgba(103, 121, 175, 1) 100%);
+  --bg-secondary: linear-gradient(0deg,rgba(103, 121, 175, 1) 0%, rgba(74, 91, 148, 1) 65%, rgba(33, 44, 78, 1) 100%);
   --text-primary: #ffffff;
   --text-secondary: #e0e0e0;
   --text-muted: #a0a0a0;
@@ -68,7 +68,7 @@ html {
   --footer-bg: #0d0d0d;
   --footer-text: rgba(255, 255, 255, 0.6);
   --demo-img-opacity: 0.9;
-  --partner-logo-opacity: 0.6;
+  --partner-logo-opacity: 1;
 }
 
 /* Dark theme specific adjustments */
@@ -85,11 +85,11 @@ html {
 }
 
 .theme-section {
-  background-color: var(--bg-primary);
+  background: var(--bg-primary);
 }
 
 .theme-section-alt {
-  background-color: var(--bg-secondary);
+  background: var(--bg-secondary);
 }
 
 .theme-section-img {
@@ -161,6 +161,21 @@ html {
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
 }
 
+.theme-partner-box {
+  opacity: 1;
+  box-shadow: 0 0 20px rgba(103, 121, 175, 0.6), 0 0 40px rgba(103, 121, 175, 0.4);
+  filter: drop-shadow(0 0 10px rgba(103, 121, 175, 0.8));
+  box-sizing: content-box;
+  height: 60px;
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 10px;
+  border-radius: 8px;
+  background-color: #ededede1;
+}
+
 .theme-partner-logo {
   opacity: var(--partner-logo-opacity);
   transition: opacity 0.3s ease;
@@ -173,4 +188,6 @@ html {
 .partner-logo {
   max-height: 60px;
   max-width: 120px;
+  border-radius: 8px;
+  padding: 10px
 }
