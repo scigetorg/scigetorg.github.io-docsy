@@ -36,4 +36,4 @@ menu:
 
 # Neurodesk
 
-See [neurodesk.org](https://neurodesk.org) for a neuroimaging flavour of the sciget platform
+See [neurodesk.org](https://neurodesk.org) for a neuroimaging flavour of the Sciget platform
