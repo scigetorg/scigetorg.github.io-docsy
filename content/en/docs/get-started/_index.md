@@ -7,7 +7,11 @@ menu:
     weight: 9
 ---
 
-# Scigetapp
+This guide will show to how to install and run the scigetapp with a general scientific analysis environment
+> See [neurodesk.org](https://neurodesk.org) for a neuroimaging flavour of the Sciget platform
+
+
+## Scigetapp
 
 - Use [this](https://github.com/scigetorg/scigetapp/releases/tag/v0.0.1) link to download the scigetapp for your environment
 
@@ -34,6 +38,6 @@ menu:
 - Choose **Desktop RDP** (recommended) or **Desktop VNC**
 - The app will load into a full linux desktop environment with "Software-Applications" on the desktop to choose from to launch
 
-# Neurodesk
+## Neurodesk
 
 See [neurodesk.org](https://neurodesk.org) for a neuroimaging flavour of the Sciget platform
