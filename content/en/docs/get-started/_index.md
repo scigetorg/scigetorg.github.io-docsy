@@ -7,6 +7,10 @@ menu:
     weight: 9
 ---
 
-More information soon ...
+# Scigetapp
 
-> See [neurodesk.org](https://neurodesk.org) for a neuroimaging flavour of the sciget platform
+Use [this](https://github.com/scigetorg/scigetapp/releases/tag/v0.0.1) link to download the scigetapp for your environment
+
+# Neurodesk
+
+See [neurodesk.org](https://neurodesk.org) for a neuroimaging flavour of the sciget platform
