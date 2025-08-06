@@ -122,6 +122,7 @@ Sciget App creates new sessions by launching a locally running server and connec
 
 <img src="/static/docs/getting-started/scigetapp/connect-to-local.png" width="550">
 
+
 ## Connecting to a remote server
 
 It can also connect to an existing server instance for each mini app that is running remotely. In order to connect to a server, click the `Launch remote` button.
@@ -132,7 +133,29 @@ This will launch a dialog that automatically lists the remote server instances f
 
 Select a server from the list or enter the URL of the application server. If the server requires a token for authentication, make sure to include it as a query parameter of the URL as well (`/lab?token=<token-value>`). After entering a URL hit `Enter` key to connect.
 
+Use your github credentials to login
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/41ff72dc-afe8-47a9-8f04-064292fc00a2" />
+
+Click to **Start** to start scidesktop
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/17a4f36a-17b9-47f6-bbea-aa80d35f29fe" />
+
+The app will load into the new desktop in about 1min.
+The following jupyterlab environment will have all the software on the left hand panel available as modules
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/6c3cc7e5-34ce-4416-b658-b9e5aef498c0" />
+
+Click the **scidesktop** icon to open the full linux desktop
+Choose **Desktop RDP** (recommended) or **Desktop VNC**
+The app will load into a full linux desktop environment with "Software-Applications" on the desktop to choose from to launch
+
+
+{{< alert color="info" >}}
 If the `Persist session data` option is checked, then the session information is stored and Sciget App will re-use this data on the next launch. If this option is not checked, the session data is automatically deleted at the next launch and servers requiring authentication will prompt for re-login.
+{{</ alert >}}
+
+## Privacy setting
 
 You can delete the stored session data manually at any time by using the `Clear History` option in the Privacy tab of Settings dialog.
 
