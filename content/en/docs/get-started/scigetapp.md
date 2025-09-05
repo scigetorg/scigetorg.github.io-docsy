@@ -38,7 +38,7 @@ If you do NOT have privileged access → Use TinyRange Engine, or run remote ins
 - [Red Hat, Fedora, SUSE Linux Installer x64](https://github.com/scigetorg/scigetapp/releases/latest/download/ScigetApp-Setup-Fedora-x64.rpm)
 - [Debian, Ubuntu Linux Installer arm64](https://github.com/scigetorg/scigetapp/releases/download/v1.8.0/ScigetApp-Setup-Debian-arm64.deb)
 - [Red Hat, Fedora, SUSE Linux Installer arm64](https://github.com/scigetorg/scigetapp/releases/latest/download/ScigetApp-Setup-Fedora-arm64.rpm)
-- [macOS Intel Installer](https://github.com/Sciget/scigetapp/releases/latest/download/ScigetApp-Setup-macOS-x64.dmg), [macOS Apple silicon Installer](https://github.com/scigetorg/scigetapp/releases/latest/download/ScigetApp-Setup-macOS-arm64.dmg)
+- [macOS Intel Installer](https://github.com/scigetorg/scigetapp/releases/latest/download/ScigetApp-Setup-macOS-x64.dmg), [macOS Apple silicon Installer](https://github.com/scigetorg/scigetapp/releases/latest/download/ScigetApp-Setup-macOS-arm64.dmg)
 - [Windows Installer](https://github.com/scigetorg/scigetapp/releases/latest/download/ScigetApp-Setup-Windows.exe)
 
 
